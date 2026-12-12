@@ -1,13 +1,10 @@
-Application Screenshots
+## Application Screenshots
 
-Dashboard
+### Dashboard
+![Dashboard](dashboard.png)
 
-"Employee Management Dashboard" (screenshots/dashboard.png)
+### View employees
+![Product Management](employees.png)
 
-Employee Records
-
-"Employee Records" (screenshots/employees.png)
-
-Add Employee
-
-"Add Employee Form" (screenshots/add-employee.png)
+### add employee 
+![Ordering Interface](add-employee.png)
